@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-04T11:53:19Z",
- "latest_frame_utc": "2026-12-04T11:50:00Z",
- "latest_frame_unix": 1796385000,
+ "generated_utc": "2026-12-04T12:08:17Z",
+ "latest_frame_utc": "2026-12-04T12:00:00Z",
+ "latest_frame_unix": 1796385600,
  "steps_min": [
   10,
   20,
